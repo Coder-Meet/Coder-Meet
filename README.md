@@ -2,7 +2,7 @@
   <a href="https://letsmeetpatel.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-      <img src="assets/banner-light.svg" width="810" alt="Meet Patel. Vol. 4, Fall 2026, Waterloo, Ontario. Software engineer. AI agents and the backends they run on. University of Waterloo. Open to work, Summer 2027.">
+      <img src="assets/banner-light.svg" width="810" alt="Meet Patel. Vol. 4, Fall 2026, Waterloo, Ontario. Software engineer. AI agents and the backends they run on. University of Waterloo. Incoming software development engineer intern at AWS, Summer 2027.">
     </picture>
   </a>
 </p>
@@ -11,9 +11,9 @@ I build agents and the backend systems around them. I'm a third-year Computer Sc
 
 ### Latest
 
+- Incoming Software Development Engineer Intern at Amazon Web Services (AWS) in Vancouver, May to August 2027.
 - Software engineer intern at Modern Menopause in Toronto, working across a NestJS and GraphQL API, a React pharmacy portal and a patient app.
 - Computer Science at the University of Waterloo, AI specialization, 3.9 GPA.
-- Open to Summer 2027 internships.
 
 ### Features
 
@@ -45,6 +45,6 @@ CourseMatch AI is live at [goodbyequest.com](https://goodbyequest.com). Two Worl
 
 ### Classifieds
 
-**Wanted:** a hard system and a four-month window, May to August 2027.
+**Filled:** the May to August 2027 window. I am joining AWS in Vancouver as a software development engineer intern.
 
 [Website](https://letsmeetpatel.com) · [LinkedIn](https://linkedin.com/in/mp518) · [m46patel@uwaterloo.ca](mailto:m46patel@uwaterloo.ca)

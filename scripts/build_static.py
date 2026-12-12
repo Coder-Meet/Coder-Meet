@@ -37,11 +37,11 @@ NAMEPLATE = "Meet Patel"
 EDITION = ["Vol. 4", "Fall 2026", "Waterloo, Ontario"]
 EDITION_DAY, EDITION_NIGHT = "GitHub edition", "Night edition"
 STRAP = ["Software engineer", "AI agents and the backends they run on", "University of Waterloo"]
-STAMP = ["Open to work", "Summer 2027"]
+STAMP = ["AWS Intern", "Summer 2027"]
 MONOGRAM = "M"
 BANNER_ALT = (
     "Meet Patel. Vol. 4, Fall 2026, Waterloo, Ontario. Software engineer. AI agents and the backends they run on. "
-    "University of Waterloo. Open to work, Summer 2027."
+    "University of Waterloo. Incoming software development engineer intern at AWS, Summer 2027."
 )
 
 # One word or phrase of each headline (`spot`) is printed in cobalt, as on the site.
