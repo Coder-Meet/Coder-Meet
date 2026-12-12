@@ -24,7 +24,7 @@ I build agents and the backend systems around them. I'm a third-year Computer Sc
   --><a href="https://github.com/Coder-Meet/agentic-social-research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-twoworlds-dark.svg"><img src="assets/card-twoworlds-light.svg" width="270" alt="Feature 3 of 3. Two Worlds. Ask a city a policy question: synthetic residents act it out on a mapped stretch of Toronto, and a dashboard compares the world with and without the change. Built by a team of 4 at Hack the Valley 11, October 2026."></picture></a>
 </p>
 
-CourseMatch AI is live at [goodbyequest.com](https://goodbyequest.com). Two Worlds has a [repo](https://github.com/Coder-Meet/agentic-social-research) and a [live demo](https://twotwosmyworld.select/experience/). MedClaw and Admin Clerk were built at MedMe Health and are not public. The longer write-ups are on [my site](https://letsmeetpatel.com).
+CourseMatch AI is live at [goodbyequest.com](https://goodbyequest.com). Two Worlds has a [repo](https://github.com/Coder-Meet/agentic-social-research). MedClaw and Admin Clerk were built at MedMe Health and are not public. The longer write-ups are on [my site](https://letsmeetpatel.com).
 
 ### Index of tools
 
